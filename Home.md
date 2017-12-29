@@ -10,4 +10,4 @@ A tranzakciós adatok objektum-relációs ([ORM](https://hu.wikipedia.org/wiki/O
 A szerver oldali kód alap építő eleme a [Spring](https://spring.io/) keretrendszer, amely alap modulja ([Spring Framework](https://projects.spring.io/spring-framework/)) elsősorban a függőségek kezeléséről, valamint a REST kérések kiszolgálásáról gondoskodik. A keretrendszer [Spring Security](https://projects.spring.io/spring-framework/) modulja pedig az autentikációt szolgálja.
    
 ## Google Web Toolkit
-x
+A kliens oldali technológia alapját a Java 8 forrásból JavaScipt kódot fordító GWT határozza meg. A kliens oldali ökoszisztémát a nézetek vezérlését ([MVC](https://hu.wikipedia.org/wiki/Modell-n%C3%A9zet-vez%C3%A9rl%C5%91)) és a REST alapú adatkommunikációt megvalósító [GWTP](https://github.com/ArcBees/GWTP) keretrendszer, valamint a nézetek [Material Design](https://material.io/) jellegű kialakítását biztosító [GwtMaterialDesign](https://github.com/GwtMaterialDesign/gwt-material) keretrendszer alkotják.
