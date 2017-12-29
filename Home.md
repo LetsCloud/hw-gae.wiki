@@ -3,7 +3,7 @@ A projekt felhő alapú mobil WEB alkalmazás(ok) fejlesztését szándékozik b
 ## Google Application Engine
 A Google Application Engine a [Google Cloud Platform](https://cloud.google.com/)(GCP) felhős infrastruktúra platform szolgáltatása ([PaaS](https://en.wikipedia.org/wiki/Platform_as_a_service)) WEB alkalmazások fejlesztéséhez és működtetéséhez. A szolgáltatás több programozási nyelven (Node.js, Java, Ruby, C#, Go, Python és PHP), több féle futtató környezetet (Java esetén [standard 7](https://cloud.google.com/appengine/docs/standard/java/runtime), [standard 8](https://cloud.google.com/appengine/docs/standard/java/runtime-java8) és [flexibilis 8](https://cloud.google.com/appengine/docs/flexible/java/dev-jetty9)) tesz elérhetővé. A projekt indulása idején a Java 7-es környezet volt elérhető, így a szerver oldali kód még Java 7-ben leledzik. Az elkövetkező időszak nagy feladata a standard 8-as környezetre történő átállás.
 
-A tranzakciós adatok tárolásáról a GCP kínálatában található NOSQL [Cloud Datastore](https://cloud.google.com/datastore/) adatbáziskezelő gondoskodik, az adatok elemzésről pedig a [BigQuery](https://cloud.google.com/bigquery/) szolgáltatás.
+A tranzakciós adatok tárolásáról a [GCP](https://cloud.google.com/) kínálatában található NOSQL [Cloud Datastore](https://cloud.google.com/datastore/) adatbáziskezelő gondoskodik, az adatok elemzésről pedig a [BigQuery](https://cloud.google.com/bigquery/) szolgáltatás.
 
 A tranzakciós adatok objektum-relációs ([ORM](https://hu.wikipedia.org/wiki/Objektum-rel%C3%A1ci%C3%B3s_lek%C3%A9pz%C3%A9s)) leképzését az [Objectify](https://github.com/objectify/objectify) keretrendszer végzi.
 
