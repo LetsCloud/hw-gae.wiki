@@ -16,7 +16,7 @@ x
 x
 ## Service Worker frissítés
 x
-## Felmerülhető problémák
+## Javaslatok a felmerülő problémákra
 x
 ### Hibás installálás
 x
