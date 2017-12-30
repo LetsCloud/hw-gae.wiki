@@ -1,0 +1,4 @@
+A PWA olyan WEB alkalmazás amely csodálatos élményt nyújt interneten keresztül, azaz a technológia hátterének köszönhetően képes natív applikáció közeli élményben részesíteni a felhasználókat. A PWA-k általános fő jellemzői:
+* Megbízható - Azonnal betöltődik még rossz hálózati körülmények között is.
+* Gyors - Felhasználói interakciókra gyorsan reagál gördülékeny animációkkal és akadozás mentes görgetéssel.
+* Megnyerő - Natív alkalmazás érzését keltve nagyfokú felhasználói élményt nyújt.
