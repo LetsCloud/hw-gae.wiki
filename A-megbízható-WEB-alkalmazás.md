@@ -1,2 +1,7 @@
 PWA esetén a megbízhatóság a Web alkalmazás azonnali betölthetőségét jelenti, függetlenül a hálózat állapotától. Ezen jellemző a WEB alkalmazás erőforrásainak gyorsító tárazásával (cashe) oldható meg, ahonnan azok már megbízhatóan betölthetők.
+
 A Web alkalmazás erőforrásait a kliens oldali alkalmazás részét képező [Service Worker](https://developers.google.com/web/fundamentals/primers/service-workers/) JavaScript eljárás tölti a gyorsító tárba.
+
+A Service Worker JavaScript eljárás a Web alkalmazástól függetlenül fut a háttérben az ezt támogató böngészőben.
+
+ 
