@@ -1,0 +1,1 @@
+PWA esetén a megbízhatóság a WEB alkalmazás azonnali beettölthetőségét jelenti, függetlenül a hálózat állapotától. Ezen jellemző a WEB alkalmazás erőforrásainak cashe betöltésével oldható meg, ahonnan azok már megbízhatóan betölthetők.
