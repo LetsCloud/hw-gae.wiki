@@ -26,7 +26,7 @@ x
 x
 #### Non-CORS fail by default
 x
-#### Handling responsive images
+### Reszponzív képek kezelése
 x
 
  
