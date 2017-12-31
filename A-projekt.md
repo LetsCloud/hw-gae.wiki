@@ -14,6 +14,6 @@ A kliens oldali technológia alapját a Java 8 forrásból JavaScipt kódot ford
 
 # A mobil Web rendszer áttekintése
 ## Magas nézet
-x
-![Magas nézet](https://github.com/LetsCloud/hw-gae/blob/af669f735ba227e7110c55337eaeaee35491cf77/wiki/images/Magas%20n%C3%A9zet.png)
+A mobil Web alkalmazás rendszer modulárisan épül fel. A rendszer alapját a szerver modul (hw-gae-server) képezi, amely a GCP Appengine futtató környezetében fut. A felhasználók által megtapasztalható kliens modulok (hw-gae-client_XXX) az egyes szakmai Web appokat testesítik meg. A Web appok Single Page Application-ok ([SPA](http://singlepageappbook.com/goal.html)), amelyek a megosztott modulon keresztül kommunikálnak a szerver modullal.  
+![Magas nézet](https://github.com/LetsCloud/hw-gae/blob/master/wiki/images/Magas%20n%C3%A9zet.png)
 x
