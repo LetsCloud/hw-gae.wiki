@@ -15,5 +15,5 @@ A kliens oldali technológia alapját a Java 8 forrásból JavaScipt kódot ford
 # A mobil Web rendszer áttekintése
 ## Magas nézet
 x
-![Magas nézet](https://drive.google.com/file/d/1-mVP7VzquQ6rzmGQxcL_Wq_bgDYwnJYd/view?usp=sharing)
+![Magas nézet](https://photos.app.goo.gl/wZGIDAu7ZWtcLi972)
 x
