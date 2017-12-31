@@ -13,3 +13,7 @@ A szerver oldali kód alap építő eleme a [Spring](https://spring.io/) keretre
 A kliens oldali technológia alapját a Java 8 forrásból JavaScipt kódot fordító GWT határozza meg. A kliens oldali ökoszisztémát a nézetek vezérlését ([MVC](https://hu.wikipedia.org/wiki/Modell-n%C3%A9zet-vez%C3%A9rl%C5%91)) és a REST alapú adatkommunikációt megvalósító [GWTP](https://github.com/ArcBees/GWTP) keretrendszer, valamint a nézetek [Material Design](https://material.io/) jellegű kialakítását biztosító [GwtMaterialDesign](https://github.com/GwtMaterialDesign/gwt-material) keretrendszer alkotják.
 
 # A mobil Web rendszer áttekintése
+## Magas nézet
+x
+![Magas nézet](https://drive.google.com/file/d/1-mVP7VzquQ6rzmGQxcL_Wq_bgDYwnJYd/view?usp=sharing)
+x
